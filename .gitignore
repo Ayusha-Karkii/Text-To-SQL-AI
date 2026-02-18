@@ -1,1 +1,6 @@
 .env
+university.db
+# Virtual environments
+env/
+venv/
+.venv/
